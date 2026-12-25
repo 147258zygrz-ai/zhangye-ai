@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: zhangye-ai
+    runtime: python
+    plan: free
+    buildCommand: echo ok
+    startCommand: python3 server.py
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: DAILY_LIMIT
+        value: "30"
